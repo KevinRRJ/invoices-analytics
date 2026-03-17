@@ -53,7 +53,7 @@ Este proyecto usa variables de entorno para proteger las credenciales de la base
 Crea un archivo `.env` en la raíz del proyecto con la siguiente estructura:
 ```
 DB_HOST=localhost
-DB_NAME=invoices_db
+DB_NAME=analytics_inovices 
 DB_USER=tu_usuario
 DB_PASSWORD=tu_password
 ```
