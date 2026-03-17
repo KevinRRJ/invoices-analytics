@@ -33,21 +33,16 @@ venv\Scripts\activate      # Windows
 source venv/bin/activate   # Mac/Linux
 ```
 
-Instala las dependencias:
-```bash
-pip install -r requirements.txt
-```
-
 ## Instalación
-
 1. Clona el repositorio
 ```bash
-git clone https://github.com/tu-usuario/invoices-analytics.git
+git clone https://github.com/KevinRRJ/invoices-analytics.git
 ```
 
 2. Instala las dependencias
+
 ```bash
-pip install pandas plotly fastapi uvicorn sqlalchemy psycopg2-binary
+pip install -r requirements.txt
 ```
 
 3. Configura la base de datos PostgreSQL y actualiza las credenciales en `.env`
